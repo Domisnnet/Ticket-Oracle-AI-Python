@@ -170,7 +170,7 @@ Explore o projeto completo no repositório oficial:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-[![Repositório](https://img.shields.io/badge/Repositório-Domisnnet%2FTicket--Oracle--AI--Python-E91E63?style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/Domisnnet/Ticket-Oracle-AI-Python)
+[![Repositório](https://img.shields.io/badge/Repositório-Domisnnet%2FTicket--Oracle--AI--Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/Domisnnet/Ticket-Oracle-AI-Python)
 
 ---
 
