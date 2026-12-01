@@ -1,14 +1,9 @@
 import os
 import sys
 from pathlib import Path
-
 from dotenv import load_dotenv
-
-# Garante que o `src/` entre no path, independente de onde rodar
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-
 from data.triator import triagem
-
 load_dotenv()
 
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
