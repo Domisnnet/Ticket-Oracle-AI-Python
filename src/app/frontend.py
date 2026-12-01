@@ -36,6 +36,22 @@ st.markdown("""
   .metric-card h2 { margin: 0; font-size: 28px; }
   .metric-card p { margin: 0; font-size: 12px; opacity: 0.8; }
   h1, h2, h3, p, label, span { color: white !important; }
+
+  header[data-testid="stHeader"] {
+    display: none !important;
+  }
+  
+  div[data-testid="stToolbar"] {
+    display: none !important;
+  }
+  
+  footer {
+    display: none !important;
+  }
+  
+  .block-container {
+    padding-top: 1rem !important;
+  }
 </style>
 """, unsafe_allow_html=True)
 
