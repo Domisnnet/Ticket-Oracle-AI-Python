@@ -19,7 +19,7 @@ st.markdown("""
   .glass {
     background: rgba(255,255,255,0.10);
     backdrop-filter: blur(12px);
-    border: 1px solid rgba(255,255,255,0.18);
+    border: 3px solid rgba(255,255,255,0.5);
     border-radius: 16px;
     padding: 20px;
     margin-bottom: 16px;
@@ -30,7 +30,7 @@ st.markdown("""
     border-radius: 14px;
     padding: 14px;
     text-align: center;
-    border: 1px solid rgba(255,255,255,0.15);
+    border: 3px solid rgba(255,255,255,0.5);
     color: white;
   }
   .metric-card h2 { margin: 0; font-size: 28px; }
