@@ -84,31 +84,36 @@ PYTHON_VERSION=3.11.0
 <h2 id="instalacao">6. 🚀 Instalação e Configuração Local</h2>
 
 <h4> Clonar o Repositório:</h4>
+
 ```bash
 git clone https://github.com/Domisnnet/Ticket-Oracle-AI-Python.git
 ```
 
-# Acessar a pasta
+<h4>Acessar a pasta:</h4>
+
 ```bash
 cd Ticket-Oracle-AI-Python
 ```
-# Criar e ativar o ambiente virtual
+<h4>Criar e ativar o ambiente virtual:</h4>
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate
 ```
 
-# Instalar as dependências
+<h4>Instalar as dependências:</h4>
+
 ```bash
 pip install -r requirements.txt
 ```
 
-# Rodar a aplicação
+<h4>Rodar a aplicação:</h4>
+
 ```bash
 streamlit run src/app/frontend.py
 ```
 
-Crie um arquivo `.env` na raiz com:
+<h4>Crie um arquivo `.env` na raiz com:</h4>
 
 ```bash
 GOOGLE_API_KEY=sua_chave_aqui
@@ -165,7 +170,6 @@ Explore o projeto completo no repositório oficial:
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
 [![Repositório](https://img.shields.io/badge/Repositório-Domisnnet%2FTicket--Oracle--AI--Python-E91E63?style=for-the-badge&logo=github&labelColor=0d1117)](https://github.com/Domisnnet/Ticket-Oracle-AI-Python)
 
 ---
@@ -174,7 +178,7 @@ Explore o projeto completo no repositório oficial:
 
 | Atribuição | Responsável / Recurso | Descrição |
 | :--------- | :-------------------- | :---------- |
-| **Python Dev** | **DomisDev** | Design, front-end Streamlit, integração com Gemini e configuração de deploy. |
+| **Python Dev** | **DomisDev** | Design, Front End Streamlit , integração com Gemini e configuração de deploy. |
 | **IA**  | **Google Gemini** | Classificação e análise dos tickets. |
 | **Hosting**   | **Render** | Hospedagem da aplicação Streamlit. |
 
@@ -183,6 +187,7 @@ Explore o projeto completo no repositório oficial:
 <h2 id="licenca">11. 📄 Licença</h2>
 
 Este projeto está sob a [![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://github.com/Domisnnet/Ticket-Oracle-AI-Python/blob/main/LICENSE)
+
 
 ---
 
