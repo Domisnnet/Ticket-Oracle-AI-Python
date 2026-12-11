@@ -50,7 +50,7 @@
 
 <h2 id="como-acessar">3. 🚀 Como Acessar:</h2>
 
-> Clique no botão abaixo para abrir o Ticket Oracle online:
+> Clique no botão abaixo para abrir o Ticket Oracle Online:
 
 <div align="left">
   <a href="https://ticket-oracle-ai-python.onrender.com" target="_blank">
