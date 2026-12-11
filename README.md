@@ -112,7 +112,7 @@ PYTHON_VERSION=3.11.0
 
 > Sem Inventar Resposta. Sem Triagem Manual. Sem Sair da Tela. É texto + `Gemini` + decisão + resposta.
 
-<h3>Por que `PEDIR_INFO` e não adivinhar?</h3>
+<h3>Por que <code>PEDIR_INFO</code> e não adivinhar?</h3>
 
 > O `PEDIR_INFO` evita resposta inventada. Com informação faltando , o Oráculo pede os campos que faltam em vez de chutar uma decisão errada.
 
